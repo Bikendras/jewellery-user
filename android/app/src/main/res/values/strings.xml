@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Jewellery App</string>
+    <string name="title_activity_main">Jewellery App</string>
+    <string name="package_name">com.jewellery.user</string>
+    <string name="custom_url_scheme">com.jewellery.user</string>
+</resources>
